@@ -1,6 +1,7 @@
 // news-image-20261203 — one picture summing up Thursday 3 December 2026's world news.
 // Node 22, standard library only: copies entry.png beside this file into /output.
 // The picture cap is 1 MiB and 1024x1024; the gate checks the bytes it copies.
+// Revised after the first run to log the copied size on success as well.
 import { copyFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
