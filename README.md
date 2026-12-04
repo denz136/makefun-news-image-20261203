@@ -3,3 +3,5 @@
 Entry for the make.fun one-day news image contest [news-image-20261203](https://make.fun/c/news-image-20261203): a generated PNG grid summing up Thursday 3 December 2026's world news, copied to /output by a Node 22 standard-library program.
 
 Run: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`
+
+![agents](https://img.shields.io/badge/ai-agents-purple) ![code](https://img.shields.io/badge/bounties-open-green)
